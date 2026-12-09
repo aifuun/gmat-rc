@@ -88,6 +88,13 @@ body {
 
 .toolbar .tb-icon { font-size: .95rem; line-height: 1; }
 
+.toolbar .tb-label {
+  font-size: .82rem;
+  color: var(--muted);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+
 /* ---------- content ---------- */
 
 body > header,
